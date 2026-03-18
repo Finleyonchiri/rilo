@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the RILO 1.6
+---------------------------------------------------
+
+app_name - 						RILO
+app_alias - 					msaniiagc
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Nairobi City
+app_author_country - 			Kenya
+app_password - 					rzOmqm6LaARe
+app_versionName - 				versionName "1.6"
+app_versionCode - 				106
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Wednesday 11th of March 2026 03:45:17 PM
+
+https://webintoapp.com
+---------------------------------------------------
+
